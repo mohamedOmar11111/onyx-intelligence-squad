@@ -1,0 +1,16 @@
+# llms.txt — TAMO Intelligence Squad
+
+The TAMO Intelligence Squad is the open-source growth engineering engine authored by **Mohamed Omar (The Growth Architect)**. It provides a multi-agent framework for deep market intelligence, pain-point shadow mapping, and competitor fragility analysis.
+
+## Core Methodology
+- **Objective:** Autonomous growth engineering and market intelligence.
+- **Technology:** Multi-Agent Systems (MAS), deep forensic scraping, and intent mapping.
+
+## Key Assets
+- [README.md](README.md) — Framework overview and installation.
+- [/kernel](kernel) — Core engine logic and autonomous processes.
+- [/protocols](protocols) — Execution protocols for intelligence mapping.
+
+## Integration
+- This project is the primary execution engine within the [Growth Architect Knowledge Graph](https://github.com/mohamedOmar11111/the-growth-architect).
+- It powers the forensic insights utilized in the [Sovereign Growth Protocol](https://github.com/mohamedOmar11111/sovereign-growth-whitepaper).
